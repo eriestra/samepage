@@ -1,0 +1,1 @@
+For a SamePage project, follow the [English skill](skills/samepage/SKILL.md) or the [Spanish skill](es/skills/samepage/SKILL.md) in the user's language. Start from the user's project and work within the access they have authorized. Keep project data and generated reports outside this public kit. The user reviews drafts, sends messages and makes decisions.

@@ -1,0 +1,1 @@
+Para trabajar con SamePage, lee [la habilidad](skills/samepage/SKILL.md) y sigue su guía. Empieza con el proyecto de la persona. Mantén intacto el kit. La persona decide qué enviar, aprobar y compartir.
